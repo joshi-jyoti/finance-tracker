@@ -14,35 +14,6 @@
 
 ---
 
-## Table of Contents
-
-- [Features](#features)
-- [Tech Stack](#tech-stack)
-- [Getting Started](#getting-started)
-  - [Prerequisites](#prerequisites)
-  - [Installation](#installation)
-  - [Build for Production](#build-for-production)
-- [How It Works](#how-it-works)
-  - [Architecture Overview](#architecture-overview)
-  - [State Management](#state-management-with-redux-toolkit)
-  - [Currency Conversion API](#currency-conversion-api)
-  - [RTK Query Integration](#rtk-query-integration)
-  - [Responsive Design](#responsive-design)
-- [Benefits](#benefits)
-  - [For Users](#for-users)
-  - [For Developers](#for-developers)
-  - [Technical Benefits](#technical-benefits)
-- [Docker Deployment](#docker-deployment)
-  - [Using Docker](#using-docker)
-  - [Using Docker Compose](#using-docker-compose)
-  - [Environment Variables in Docker](#environment-variables-in-docker)
-- [API Reference](#api-reference)
-- [Contributing](#contributing)
-- [License](#license)
-- [Support](#support)
-- [Acknowledgments](#acknowledgments)
-
----
 
 ## 🚀 Features
 
@@ -452,14 +423,4 @@ curl https://v6.exchangerate-api.com/v6/YOUR_API_KEY/latest/USD
 
 
 
-## 🙏 Acknowledgments
-
-- [Next.js](https://nextjs.org/) - The React Framework
-- [Redux Toolkit](https://redux-toolkit.js.org/) - State Management
-- [shadcn/ui](https://ui.shadcn.com/) - UI Components
-- [ExchangeRate-API](https://www.exchangerate-api.com/) - Currency Data
-- [Recharts](https://recharts.org/) - Charting Library
-- [TailwindCSS](https://tailwindcss.com/) - Styling
-
----
 
