@@ -1,0 +1,16 @@
+version: '3.8'
+
+services:
+  finance-tracker:
+    build: .
+    ports:
+      - "3000:3000"
+    environment:
+      - EXCHANGE_RATE_API_KEY=${EXCHANGE_RATE_API_KEY}
+    restart: unless-stopped
+    networks:
+      - finance-network
+
+networks:
+  finance-network:
+    driver: bridge
