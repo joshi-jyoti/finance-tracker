@@ -1,7 +1,7 @@
 <h1 align="center">Personal Finance Tracker</h1>
 
-<p align="center">
-  A modern, fully-featured personal finance management application built with Next.js 14, Redux Toolkit, and TypeScript.<br>
+<p>
+  A modern, fully-featured personal finance management application built with Next.js 14, Redux Toolkit, and TypeScript.
   Track your income, expenses, set budget goals, and convert currencies in real-time with a beautiful, responsive interface.
 </p>
 
